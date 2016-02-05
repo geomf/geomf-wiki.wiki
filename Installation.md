@@ -58,11 +58,15 @@ Repository [https://github.com/geomf/mod_tile-fork](https://github.com/geomf/mod
 ## Building the application:
 Download repository from github: [https://github.com/geomf/mod_tile-fork](https://github.com/geomf/mod_tile-fork)
 
-<<TODO>>Run commands:
+Run commands:
 
 ```
 cd mod_tile-fork/TAP_deploy
-sudo ./prepare_all
+sudo ./install_dependencies.sh
+# if above script returns errors, please run command:
+# sudo apt-get install -f
+# and re-run the install_dependencies script.
+sudo ./prepare_all.sh
 ```
 
 ## Running the application:
