@@ -12,7 +12,7 @@
   `cf cups geomf-service -p '{"database": "<postgis_db_name>", "host": "<postgis_db_host>", "port": "<postgis_db_port>", "username": "<postgis_db_username>", "password": "<postgis_db_pass>", "secret": "<secret>" "uri": "postgresql://<postgis_db_name>:<postgis_db_pass>@<postgis_db_host>:<postgis_db_port>/postgis_db_name", "mod-tile-bg-host": "<mod-tile-bg-host>", "mod-tile-bg-port": "<mod-tile-bg-port>", "mod-tile-bg-proxy": "<mod-tile-bg-proxy>", "mod-tile-fg-host": "<mod-tile-fg-host>"}`
 
 # Custom python_builpack installation
-<<TODO>>
+See https://github.com/geomf/python-apt-buildpack#building
 
 # mod_tile-containerized Installation
 ## What is the purpose of this package?
