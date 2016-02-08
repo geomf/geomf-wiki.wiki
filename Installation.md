@@ -9,7 +9,7 @@
 
 - Create User Provided Service to expose access data for PostGIS database:
 
-  `cf cups geomf-service -p '{"database": "<postgis_db_name>", "host": "<postgis_db_host>", "port": "<postgis_db_port>", "username": "<postgis_db_username>", "password": "<postgis_db_pass>", "secret": "<secret>" "uri": "postgresql://<postgis_db_name>:<postgis_db_pass>@<postgis_db_host>:<postgis_db_port>/postgis_db_name", "mod-tile-bg-host": "<mod-tile-bg-host>", "mod-tile-bg-port": "<mod-tile-bg-port>", "mod-tile-bg-proxy": "<mod-tile-bg-proxy>", "mod-tile-fg-host": "<mod-tile-fg-host>"}`
+  `cf cups geomf-service -p '{"database": "<postgis_db_name>", "host": "<postgis_db_host>", "port": "<postgis_db_port>", "username": "<postgis_db_username>", "password": "<postgis_db_pass>", "secret": "<secret>" "uri": "postgresql://<postgis_db_name>:<postgis_db_pass>@<postgis_db_host>:<postgis_db_port>/postgis_db_name"}`
 
 # Custom python_builpack installation
 See https://github.com/geomf/python-apt-buildpack#building
@@ -53,7 +53,7 @@ cf push
 
 # mod_tile-fork installation
 ## What is the purpose of this package?
-Repository [https://github.com/geomf/mod_tile-fork](https://github.com/geomf/mod_tile-fork) allows to build Ruby on Rails server application that hosts and renders raster map tiles for foreground (power systems).
+Repository [https://github.com/geomf/mod_tile-fork](https://github.com/geomf/mod_tile-fork) allows to build mod_tile server application that hosts and renders raster map tiles for foreground (power systems).
 
 ## Building the application:
 Download repository from github: [https://github.com/geomf/mod_tile-fork](https://github.com/geomf/mod_tile-fork)
