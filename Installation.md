@@ -86,7 +86,7 @@ Download repository from github: [https://github.com/geomf/ROS](https://github.c
 
 ```
 cd ROS
-sudo ./vendor_gems.sh
+./vendor_gems.sh
 ```
 
 ## Running the application:
