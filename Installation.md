@@ -121,6 +121,14 @@ This instruction describes how to setup geOMF on TAP from Ubuntu machine.
   ```
 
 ## Before first run
+1) Add required services:
+
+```
+cf cs redis28 free omf_redis_session_database
+cf cs smtp shared omf_smtp_service
+cf cs hdfs shared hdfs-instance
+```
+
 1) Change Procfile file content using commands:
 
 ```
