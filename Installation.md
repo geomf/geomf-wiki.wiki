@@ -129,7 +129,7 @@ cf cs smtp shared omf_smtp_service
 cf cs hdfs shared hdfs-instance
 ```
 
-1) Change Procfile file content using commands:
+2) Change Procfile file content using commands:
 
 ```
 cd omf-fork
@@ -137,32 +137,32 @@ mv Procfile > Procfile.bak
 echo "web: python omf/manage.py populate_database" > Procfile
 ```
 
-2) Run command:
+3) Run command:
 
 ```
 cf push
 ```
 
-3) Change back Procfile contents by command:
+4) Change back Procfile contents by command:
 
 ```
 mv Procfile.bak Procfile
 ```
 
-4) [optional*] Change .cfignore to populate hdfs with default feeders:
+5) [optional*] Change .cfignore to populate hdfs with default feeders:
 
 ```
 mv .cfignore .cfignore.bak
 cat .cfignore.bak | head -n -1 > .cfignore
 ```
 
-5) [optional*] Run command:
+6) [optional*] Run command:
 
 ```
 cf push
 ```
 
-6) [optional*] Undo the changes in .cfignore:
+7) [optional*] Undo the changes in .cfignore:
 
 ```
 mv .cfignore.bak .cfignore
