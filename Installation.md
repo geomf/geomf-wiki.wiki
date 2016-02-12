@@ -79,7 +79,7 @@ cf push
 ### What is the purpose of this package?
 Repository [https://github.com/geomf/ROS](https://github.com/geomf/ROS) allows to build Ruby on Rails server application that hosts and renders vector tiles for foreground (power systems).
 
-### Building the application:
+#### Building the application:
 Download repository from github: [https://github.com/geomf/ROS](https://github.com/geomf/ROS)
 
 <<TODO>>Run commands:
@@ -89,13 +89,13 @@ cd ROS
 ./vendor_gems.sh
 ```
 
-### Running database migrations:
+#### Running database migrations:
 
 ```
 cf push -c 'rake db:create db:migrate && sleep infinity' -i 1 --no-route
 ```
 
-### Running the application:
+#### Running the application:
 
 ```
 cf push
@@ -104,7 +104,7 @@ cf push
 # geOMF Installation
 This instruction describes how to setup geOMF on TAP from Ubuntu machine.
 
-## Download repository
+#### Download repository
 - Clone OMF repository from gihub: [https://github.com/geomf/omf-fork](https://github.com/geomf/omf-fork)
 - Go to cloned repository directory
 
@@ -126,7 +126,7 @@ This instruction describes how to setup geOMF on TAP from Ubuntu machine.
   sudo ./vendor_all.sh
   ```
 
-## Before first run
+#### Before first run
 1) Add required services:
 
 ```
@@ -176,7 +176,7 @@ mv .cfignore.bak .cfignore
 
 _optional*_ - needed only if you want to use default set of power systems provided with the repository
 
-## Running geOMF
+#### Running geOMF
 Simply run command:
 
 ```
