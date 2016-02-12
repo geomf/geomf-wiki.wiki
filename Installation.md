@@ -15,10 +15,10 @@
 See https://github.com/geomf/python-apt-buildpack#building
 
 # mod_tile-containerized Installation
-## What is the purpose of this package?
+#### What is the purpose of this package?
 Repository [https://github.com/geomf/mod_tile-containerized](https://github.com/geomf/mod_tile-containerized) allows to build docker image containing mod_tile server, together with world shape files and geomf-customized OSM styling. It also contains simple proxying application, to enable access to the container that can be accessed only from internal Cloud Foundry network while deployed on TAP. Overall - this application hosts and renders raster map tiles that are exposed as background in geOMF's iD editor.
 
-## How to build the container:
+#### How to build the container:
 Download repository from github: [https://github.com/geomf/mod_tile-containerized](https://github.com/geomf/mod_tile-containerized)
 
 Run script that configures your future image content:
@@ -42,7 +42,7 @@ Deploy this image to your TAP environment and update service that exposes its lo
 cf uups geomf-service -p '{"mod-tile-bg-host": "<docker_container_ip>", "mod-tile-bg-port": <docker_container_port>, "database": "<postgis_db_name>", "host": "<postgis_db_host>", "port": <postgis_db_port>, "username": "<postgis_db_username>", "password": <postgis_db_pass>, "uri": "postgresql://<postgis_db_name>:<postgis_db_pass>@<postgis_db_host>:<postgis_db_port>/postgis_db_name",  "mod-tile-bg-proxy": "http://mod-tile-bg.<domain>", "mod-tile-fg-host": "http://mod-tile-foreground.<domain>"}
 ```
 
-## How to build & deploy proxy application
+#### How to build & deploy proxy application
 Download dependencies using npm and deploy application:
 
 ```
@@ -52,10 +52,10 @@ cf push
 ```
 
 # mod_tile-fork installation
-## What is the purpose of this package?
+#### What is the purpose of this package?
 Repository [https://github.com/geomf/mod_tile-fork](https://github.com/geomf/mod_tile-fork) allows to build mod_tile server application that hosts and renders raster map tiles for foreground (power systems).
 
-## Building the application:
+#### Building the application:
 Download repository from github: [https://github.com/geomf/mod_tile-fork](https://github.com/geomf/mod_tile-fork)
 
 Run commands:
@@ -69,7 +69,7 @@ sudo ./install_dependencies.sh
 sudo ./prepare_all.sh
 ```
 
-## Running the application:
+#### Running the application:
 
 ```
 cf push
