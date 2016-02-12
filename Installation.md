@@ -76,10 +76,10 @@ cf push
 ```
 
 # ROS installation
-## What is the purpose of this package?
+### What is the purpose of this package?
 Repository [https://github.com/geomf/ROS](https://github.com/geomf/ROS) allows to build Ruby on Rails server application that hosts and renders vector tiles for foreground (power systems).
 
-## Building the application:
+### Building the application:
 Download repository from github: [https://github.com/geomf/ROS](https://github.com/geomf/ROS)
 
 <<TODO>>Run commands:
@@ -89,13 +89,13 @@ cd ROS
 ./vendor_gems.sh
 ```
 
-## Running database migrations:
+### Running database migrations:
 
 ```
 cf push -c 'rake db:create db:migrate && sleep infinity' -i 1 --no-route
 ```
 
-## Running the application:
+### Running the application:
 
 ```
 cf push
