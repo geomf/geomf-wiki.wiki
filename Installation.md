@@ -140,24 +140,11 @@ cf cs smtp shared omf_smtp_service
 cf cs hdfs shared hdfs-instance
 ```
 
-2) Change Procfile file content using commands:
+2) Go to cloned repository directory and populate database with admin and test user:
 
 ```
 cd omf-fork
-mv Procfile > Procfile.bak
-echo "web: python omf/manage.py populate_database" > Procfile
-```
-
-3) Run command:
-
-```
-cf push
-```
-
-4) Change back Procfile contents by command:
-
-```
-mv Procfile.bak Procfile
+cf push -c 'python omf/manage.py populate_database && sleep infinity' -i 1 --no-route
 ```
 
 5) [optional*] Change .cfignore to populate hdfs with default feeders:
