@@ -1,6 +1,11 @@
 # Prerequisites
 1. Prepare your [TAP platform](http://trustedanalytics.github.io/) that will be used to deploy geOMF stack
 2. Create two PostGIS databases (PostgreSQL 9.3.9 + postgis, fuzzystrmatch, postgis_tiger_geocoder, postgis_topology extensions) that can be accessed from your TAP environment. One database for world (background) data. And one for feeder data.
+3. Import osm data to world (background) database
+  - Download osm data http://wiki.openstreetmap.org/wiki/Planet.osm
+  - Install osm2pgsql `apt-get install osm2pgsql`
+  - Download style file: https://github.com/openstreetmap/osm2pgsql/blob/master/default.style
+  - Run `osm2pgsql <osm_data_file_path> -d <world_database_name> -U <database_user_name> -P <database_port_number> -S <style_file_apth> --hstore -C 6000`
 - Setup Cloud Foundry CLI on the machine that will be used for deployment:
   - Follow instructions from  [this](https://docs.cloudfoundry.org/devguide/cf-cli/install-go-cli.html) website to install Cloud Foundry CLI
   - Login to target Cloud Foundry API (TAP installation URI):
