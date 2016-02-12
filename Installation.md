@@ -89,6 +89,12 @@ cd ROS
 ./vendor_gems.sh
 ```
 
+## Running database migrations:
+
+```
+cf push -c 'rake db:create db:migrate && sleep infinity' -i 1 --no-route
+```
+
 ## Running the application:
 
 ```
