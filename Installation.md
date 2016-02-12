@@ -14,7 +14,7 @@
 
 - Create User Provided Service to expose access data for PostGIS database:
 
-  `cf cups geomf-service -p '{"database": "<postgis_db_name>", "host": "<postgis_db_host>", "port": "<postgis_db_port>", "username": "<postgis_db_username>", "password": "<postgis_db_pass>", "uri": "postgresql://<postgis_db_name>:<postgis_db_pass>@<postgis_db_host>:<postgis_db_port>/postgis_db_name"}`
+  `cf cups geomf-service -p '{"database": "<postgis_db_name>", "host": "<postgis_db_host>", "port": "<postgis_db_port>", "username": "<postgis_db_username>", "password": "<postgis_db_pass>", "uri": "postgresql://<postgis_db_name>:<postgis_db_pass>@<postgis_db_host>:<postgis_db_port>/postgis_db_name", "ros-host": "http://ros.<domain>"}`
 
 # Custom python_builpack installation
 See https://github.com/geomf/python-apt-buildpack#building
