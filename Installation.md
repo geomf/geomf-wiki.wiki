@@ -1,6 +1,6 @@
 # Prerequisites
 1. Prepare your [TAP platform](http://trustedanalytics.github.io/) that will be used to deploy geOMF stack
-2. Create PostGIS database (PostgreSQL 9.3.9) that can be accessed from your TAP environment
+2. Create two PostGIS databases (PostgreSQL 9.3.9 + postgis, fuzzystrmatch, postgis_tiger_geocoder, postgis_topology extensions) that can be accessed from your TAP environment. One database for world (background) data. And one for feeder data.
 - Setup Cloud Foundry CLI on the machine that will be used for deployment:
   - Follow instructions from  [this](https://docs.cloudfoundry.org/devguide/cf-cli/install-go-cli.html) website to install Cloud Foundry CLI
   - Login to target Cloud Foundry API (TAP installation URI):
