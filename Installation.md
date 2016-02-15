@@ -157,7 +157,7 @@ cat .cfignore.bak | head -n -1 > .cfignore
 6) [optional*] Run command:
 
 ```
-cf push
+cf push -c 'python omf/manage.py populate_database_with_feeders && sleep infinity' -i 1 --no-route
 ```
 
 7) [optional*] Undo the changes in .cfignore:
@@ -173,4 +173,15 @@ Simply run command:
 
 ```
 cf push
+```
+
+#### Additional commands
+
+Clearing feeder data (with all nodes, ways and relations) from database: 
+```
+cf push -c 'python omf/manage.py remove_feeders && sleep infinity' -i 1 --no-route
+```
+Clearing user data from database:
+```
+cf push -c 'python omf/manage.py remove_users && sleep infinity' -i 1 --no-route
 ```
