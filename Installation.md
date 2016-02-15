@@ -147,21 +147,21 @@ cd omf-fork
 cf push -c 'python omf/manage.py populate_database && sleep infinity' -i 1 --no-route
 ```
 
-5) [optional*] Change .cfignore to populate hdfs with default feeders:
+3) [optional*] Change .cfignore to populate hdfs with default feeders:
 
 ```
 mv .cfignore .cfignore.bak
 cat .cfignore.bak | head -n -1 > .cfignore
 ```
 
-6) [optional*] Run command:
+4) [optional*] Run command:
 
 ```
 cf push -c 'python omf/manage.py populate_database_with_feeders && sleep infinity' -i 1 --no-route
 ```
 NOTE: after running command above please wait for about 3-5 minutes to import all feeders.
 
-7) [optional*] Undo the changes in .cfignore:
+5) [optional*] Undo the changes in .cfignore:
 
 ```
 mv .cfignore.bak .cfignore
