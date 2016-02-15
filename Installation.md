@@ -159,6 +159,7 @@ cat .cfignore.bak | head -n -1 > .cfignore
 ```
 cf push -c 'python omf/manage.py populate_database_with_feeders && sleep infinity' -i 1 --no-route
 ```
+NOTE: after running command above please wait for about 3-5 minutes to import all feeders.
 
 7) [optional*] Undo the changes in .cfignore:
 
