@@ -173,7 +173,7 @@ _optional*_ - needed only if you want to use default set of power systems provid
 Simply run command:
 
 ```
-cf push
+cf push -c 'null'
 ```
 
 #### Additional commands
