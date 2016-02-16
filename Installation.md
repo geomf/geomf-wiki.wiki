@@ -23,6 +23,13 @@ See https://github.com/geomf/python-apt-buildpack#building
 #### What is the purpose of this package?
 Repository [https://github.com/geomf/mod_tile-containerized](https://github.com/geomf/mod_tile-containerized) allows to build docker image containing mod_tile server, together with world shape files and geomf-customized OSM styling. It also contains simple proxying application, to enable access to the container that can be accessed only from internal Cloud Foundry network while deployed on TAP. Overall - this application hosts and renders raster map tiles that are exposed as background in geOMF's iD editor.
 
+#### Prerequisites
+Import osm data to world (background) database
+  - Download osm data http://wiki.openstreetmap.org/wiki/Planet.osm
+  - Install osm2pgsql `apt-get install osm2pgsql`
+  - Download style file: https://github.com/openstreetmap/osm2pgsql/blob/master/default.style
+  - Run `osm2pgsql <osm_data_file_path> -d <world_database_name> -U <database_user_name> -P <database_port_number> -S <style_file_apth> --hstore -C 6000`
+
 #### How to build the container:
 Download repository from github: [https://github.com/geomf/mod_tile-containerized](https://github.com/geomf/mod_tile-containerized)
 
