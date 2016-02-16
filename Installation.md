@@ -120,7 +120,7 @@ This instruction describes how to setup geOMF on TAP from Ubuntu machine.
    Get iD dependency:
 
   ```
-  git submodule add -b master https://github.com/geomf/iD-fork static/id --name id
+  #git submodule add -b master https://github.com/geomf/iD-fork omf/static/id --name id
   git submodule foreach git pull origin master
   ```
 
