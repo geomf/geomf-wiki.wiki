@@ -158,7 +158,7 @@ cat .cfignore.bak | head -n -1 > .cfignore
 4) [optional*] Run command:
 
 ```
-cf push -c 'python omf/manage.py populate_database_with_feeders && sleep infinity' -i 1 --no-route
+cf push -c 'python omf/manage.py populate_feeders && sleep infinity' -i 1 --no-route
 ```
 NOTE: after running command above please wait for about 3-5 minutes to import all feeders.
 
@@ -178,7 +178,10 @@ cf push -c 'null'
 ```
 
 #### Additional commands
-
+Pppulating users and feeders at once
+```
+cf push -c 'python omf/manage.py populate_database_with_feeders && sleep infinity' -i 1 --no-route
+```
 Clearing feeder data (with all nodes, ways and relations) from database: 
 ```
 cf push -c 'python omf/manage.py remove_feeders && sleep infinity' -i 1 --no-route
