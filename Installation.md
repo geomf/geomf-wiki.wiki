@@ -140,7 +140,7 @@ cf push -c 'null'
 ```
 
 #### Additional commands
-Pppulating users and feeders at once
+Populating users and feeders at once
 ```
 cf push -c 'python omf/manage.py populate_database_with_feeders && sleep infinity' -i 1 --no-route
 ```
